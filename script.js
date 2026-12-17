@@ -30,6 +30,15 @@ function updateTotal() {
 productSelect.addEventListener("change", updateTotal);
 quantityInput.addEventListener("input", updateTotal);
 
+// Hide the old order summary once the order details are changed,
+// so it never shows details that no longer match the form.
+function hideOldSummary() {
+  summaryBox.hidden = true;
+}
+productSelect.addEventListener("change", hideOldSummary);
+quantityInput.addEventListener("input", hideOldSummary);
+nameInput.addEventListener("input", hideOldSummary);
+
 orderForm.addEventListener("submit", function (event) {
   event.preventDefault();
   var valid = true;
