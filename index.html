@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetCrumbs Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SweetCrumbs Bakery</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Freshly Baked, Made with Love</h2>
+      <p>Welcome to SweetCrumbs Bakery, your neighborhood spot for warm bread, tasty pastries, and homemade cakes.</p>
+      <button id="explore-btn">Explore Our Bakery</button>
+      <a class="view-menu" href="#menu">View Menu &rarr;</a>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>SweetCrumbs Bakery is a small family bakery. We bake everything fresh each morning using simple, quality ingredients and traditional recipes.</p>
+    </section>
+
+    <section id="menu">
+      <h2>Our Freshly Baked Favourites</h2>
+      <div class="menu-grid">
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Chocolate cake">
+              <defs>
+                <linearGradient id="ck1" x1="0" x2="1"><stop offset="0" stop-color="#4a2514"/><stop offset=".45" stop-color="#7a4426"/><stop offset="1" stop-color="#3b1c0e"/></linearGradient>
+                <radialGradient id="ck2" cx=".4" cy=".4"><stop offset="0" stop-color="#8a5030"/><stop offset="1" stop-color="#4a2514"/></radialGradient>
+              </defs>
+              <ellipse cx="100" cy="122" rx="86" ry="13" fill="#b89a74" opacity=".45"/>
+              <ellipse cx="100" cy="116" rx="82" ry="14" fill="#fffaf2" stroke="#e3cfb4"/>
+              <path d="M45 58 v47 a55 12 0 0 0 110 0 v-47z" fill="url(#ck1)"/>
+              <path d="M45 76 a55 12 0 0 0 110 0 v9 a55 12 0 0 1 -110 0z" fill="#f4dfbd"/>
+              <ellipse cx="100" cy="58" rx="55" ry="12" fill="url(#ck2)"/>
+              <path d="M62 60 q-4 12 3 14 q6 2 5 -12z M92 68 q-3 14 4 16 q6 1 5 -14z M126 66 q-3 12 3 14 q6 1 6 -12z" fill="#3b1c0e"/>
+              <ellipse cx="88" cy="55" rx="24" ry="3.5" fill="#fff" opacity=".18"/>
+              <circle cx="100" cy="47" r="8" fill="#b3122b"/>
+              <circle cx="97" cy="44" r="2.5" fill="#fff" opacity=".6"/>
+              <path d="M100 40 q4 -8 9 -9" stroke="#3d5a1f" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3>Chocolate Cake</h3>
+          <p class="price">₹450</p>
+          <p>Rich, moist layers of chocolate sponge with silky chocolate frosting.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Butter croissant">
+              <defs>
+                <linearGradient id="cr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b45c"/><stop offset=".6" stop-color="#d98d34"/><stop offset="1" stop-color="#b56a1e"/></linearGradient>
+              </defs>
+              <ellipse cx="100" cy="116" rx="80" ry="10" fill="#b89a74" opacity=".45"/>
+              <g fill="url(#cr1)" stroke="#9c5a18" stroke-width="1.2">
+                <ellipse cx="38" cy="98" rx="17" ry="9" transform="rotate(-62 38 98)"/>
+                <ellipse cx="162" cy="98" rx="17" ry="9" transform="rotate(62 162 98)"/>
+                <ellipse cx="55" cy="78" rx="22" ry="13" transform="rotate(-48 55 78)"/>
+                <ellipse cx="145" cy="78" rx="22" ry="13" transform="rotate(48 145 78)"/>
+                <ellipse cx="80" cy="62" rx="26" ry="17" transform="rotate(-22 80 62)"/>
+                <ellipse cx="120" cy="62" rx="26" ry="17" transform="rotate(22 120 62)"/>
+                <ellipse cx="100" cy="58" rx="28" ry="22"/>
+              </g>
+              <g stroke="#fbd68f" stroke-width="2" fill="none" stroke-linecap="round" opacity=".75">
+                <path d="M88 44 q12 -6 24 0"/><path d="M62 66 q8 -10 18 -12"/><path d="M138 66 q-8 -10 -18 -12"/><path d="M44 86 q4 -6 10 -8"/><path d="M156 86 q-4 -6 -10 -8"/>
+              </g>
+              <g stroke="#9c5a18" stroke-width="1.5" fill="none" opacity=".6" stroke-linecap="round">
+                <path d="M72 70 q-4 -10 2 -18"/><path d="M128 70 q4 -10 -2 -18"/><path d="M100 80 v-24"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Butter Croissant</h3>
+          <p class="price">₹90</p>
+          <p>Flaky, golden and buttery, baked fresh every morning.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Blueberry muffin">
+              <defs>
+                <radialGradient id="mf1" cx=".4" cy=".3"><stop offset="0" stop-color="#e9b86a"/><stop offset=".7" stop-color="#c98a3e"/><stop offset="1" stop-color="#a86a28"/></radialGradient>
+                <linearGradient id="mf2" x1="0" x2="1"><stop offset="0" stop-color="#d9b88a"/><stop offset=".5" stop-color="#f1dcb8"/><stop offset="1" stop-color="#cfa974"/></linearGradient>
+              </defs>
+              <ellipse cx="100" cy="124" rx="62" ry="9" fill="#b89a74" opacity=".45"/>
+              <path d="M54 72 L65 120 Q100 128 135 120 L146 72 Z" fill="url(#mf2)" stroke="#b8935f"/>
+              <g stroke="#b8935f" stroke-width="1.2" opacity=".8"><path d="M70 74 L75 122"/><path d="M85 74 L87 125"/><path d="M100 74 V126"/><path d="M115 74 L113 125"/><path d="M130 74 L125 122"/></g>
+              <path d="M44 76 C34 38 70 18 100 20 C130 18 166 38 156 76 Q100 88 44 76 Z" fill="url(#mf1)"/>
+              <path d="M70 36 q10 -8 22 -8" stroke="#f6d896" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+              <g fill="#2f3a7a"><circle cx="72" cy="52" r="6"/><circle cx="100" cy="40" r="6.5"/><circle cx="128" cy="54" r="6"/><circle cx="88" cy="64" r="5.5"/><circle cx="116" cy="68" r="5"/><circle cx="58" cy="68" r="5"/><circle cx="144" cy="68" r="4.5"/></g>
+              <g fill="#7f8ce0" opacity=".7"><circle cx="70" cy="50" r="1.8"/><circle cx="98" cy="38" r="2"/><circle cx="126" cy="52" r="1.8"/><circle cx="86" cy="62" r="1.6"/></g>
+            </svg>
+          </div>
+          <h3>Blueberry Muffin</h3>
+          <p class="price">₹120</p>
+          <p>Soft and fluffy muffin bursting with juicy blueberries.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Chocolate chip cookies">
+              <defs>
+                <radialGradient id="co1" cx=".4" cy=".35"><stop offset="0" stop-color="#e2ae64"/><stop offset=".75" stop-color="#c58a3f"/><stop offset="1" stop-color="#9c6428"/></radialGradient>
+              </defs>
+              <ellipse cx="100" cy="122" rx="82" ry="10" fill="#b89a74" opacity=".45"/>
+              <g fill="url(#co1)" stroke="#8a561e" stroke-width="1">
+                <circle cx="62" cy="86" r="36"/>
+                <circle cx="140" cy="88" r="34"/>
+                <circle cx="102" cy="58" r="36"/>
+              </g>
+              <g fill="#3a1d0f">
+                <path d="M96 40 l9 -3 l4 8 l-8 5z"/><path d="M112 66 l8 2 l-2 8 l-8 -3z"/><path d="M86 62 l7 -2 l3 7 l-8 2z"/><path d="M110 48 l5 4 l-4 5 l-5 -3z"/>
+                <path d="M48 78 l9 -2 l3 8 l-9 3z"/><path d="M68 94 l8 1 l-1 8 l-8 -2z"/><path d="M56 100 l6 3 l-3 6 l-6 -3z"/><path d="M76 78 l6 3 l-3 6 l-6 -3z"/>
+                <path d="M128 76 l8 -1 l2 8 l-8 2z"/><path d="M148 92 l8 2 l-3 8 l-7 -3z"/><path d="M134 100 l7 0 l1 7 l-8 0z"/><path d="M152 76 l6 2 l-2 6 l-6 -2z"/>
+              </g>
+              <g stroke="#f2cf8c" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"><path d="M80 44 q8 -10 20 -12"/><path d="M42 72 q4 -10 14 -14"/><path d="M124 74 q6 -8 16 -10"/></g>
+            </svg>
+          </div>
+          <h3>Chocolate Chip Cookies</h3>
+          <p class="price">₹150</p>
+          <p>Crisp edges, chewy centres and plenty of chocolate chips.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Strawberry cupcake">
+              <defs>
+                <linearGradient id="cu1" x1="0" x2="1"><stop offset="0" stop-color="#e98a9c"/><stop offset=".5" stop-color="#f6b3bf"/><stop offset="1" stop-color="#df7a8e"/></linearGradient>
+                <linearGradient id="cu2" x1="0" x2="1"><stop offset="0" stop-color="#f4a1b3"/><stop offset=".4" stop-color="#fcd0d9"/><stop offset="1" stop-color="#ee8ea2"/></linearGradient>
+              </defs>
+              <ellipse cx="100" cy="126" rx="56" ry="8" fill="#b89a74" opacity=".45"/>
+              <path d="M58 76 L67 122 Q100 130 133 122 L142 76 Z" fill="url(#cu1)" stroke="#d26a80"/>
+              <g stroke="#d26a80" stroke-width="1.2" opacity=".7"><path d="M72 78 L76 124"/><path d="M86 78 L88 127"/><path d="M100 78 V128"/><path d="M114 78 L112 127"/><path d="M128 78 L124 124"/></g>
+              <ellipse cx="100" cy="76" rx="48" ry="14" fill="url(#cu2)"/>
+              <ellipse cx="100" cy="62" rx="38" ry="13" fill="url(#cu2)"/>
+              <ellipse cx="100" cy="49" rx="27" ry="11" fill="url(#cu2)"/>
+              <ellipse cx="100" cy="38" rx="16" ry="8" fill="url(#cu2)"/>
+              <path d="M70 62 q10 6 22 4 M76 76 q14 8 30 4 M84 49 q8 4 16 2" stroke="#ec8399" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"/>
+              <path d="M88 24 q12 -8 24 0 q-2 22 -12 24 q-10 -2 -12 -24z" fill="#d7263d"/>
+              <path d="M96 22 l-4 -6 M104 22 l4 -6 M100 22 v-7" stroke="#3d7a2a" stroke-width="2.5" stroke-linecap="round"/>
+              <g fill="#f8d57a"><circle cx="94" cy="30" r="1"/><circle cx="102" cy="33" r="1"/><circle cx="99" cy="39" r="1"/><circle cx="107" cy="28" r="1"/></g>
+              <g stroke-width="3" stroke-linecap="round"><path d="M62 70 l5 -3" stroke="#fff"/><path d="M130 62 l5 3" stroke="#ffd166"/><path d="M80 46 l4 3" stroke="#8ecae6"/><path d="M120 76 l5 -2" stroke="#fff"/></g>
+            </svg>
+          </div>
+          <h3>Strawberry Cupcake</h3>
+          <p class="price">₹100</p>
+          <p>Light vanilla cupcake topped with fresh strawberry cream.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 200 140" role="img" aria-label="Sourdough bread">
+              <defs>
+                <radialGradient id="sd1" cx=".4" cy=".3"><stop offset="0" stop-color="#e8b36a"/><stop offset=".6" stop-color="#c98a45"/><stop offset="1" stop-color="#8f5524"/></radialGradient>
+              </defs>
+              <rect x="22" y="108" width="156" height="14" rx="5" fill="#a8743f"/>
+              <rect x="22" y="108" width="156" height="5" rx="3" fill="#c28d55"/>
+              <ellipse cx="100" cy="106" rx="76" ry="9" fill="#000" opacity=".15"/>
+              <path d="M24 90 C24 40 70 22 100 22 C130 22 176 40 176 90 C176 108 160 108 100 108 C40 108 24 108 24 90 Z" fill="url(#sd1)" stroke="#7d4a1d"/>
+              <g fill="#f3e2c2" opacity=".85">
+                <path d="M62 62 q18 -22 40 -22 q-14 8 -24 28 q-8 4 -16 -6z"/>
+                <path d="M92 74 q22 -22 44 -18 q-14 6 -26 26 q-10 2 -18 -8z"/>
+              </g>
+              <g stroke="#7d4a1d" stroke-width="2" fill="none" stroke-linecap="round" opacity=".55"><path d="M64 66 q16 -20 38 -24"/><path d="M94 78 q20 -20 42 -20"/></g>
+              <g fill="#fff" opacity=".35"><circle cx="50" cy="70" r="1.6"/><circle cx="148" cy="72" r="1.6"/><circle cx="80" cy="96" r="1.4"/><circle cx="126" cy="94" r="1.6"/><circle cx="108" cy="30" r="1.4"/><circle cx="60" cy="48" r="1.4"/><circle cx="144" cy="52" r="1.4"/></g>
+            </svg>
+          </div>
+          <h3>Sourdough Bread</h3>
+          <p class="price">₹180</p>
+          <p>Crusty, tangy loaf made with a slow-fermented sourdough starter.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2>Order Your Favourites</h2>
+      <form id="order-form" novalidate>
+        <div class="form-group">
+          <label for="customer-name">Your Name</label>
+          <input type="text" id="customer-name" placeholder="Enter your name">
+          <span class="error" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="product">Choose a Product</label>
+          <select id="product">
+            <option value="Chocolate Cake" data-price="450">Chocolate Cake - ₹450</option>
+            <option value="Butter Croissant" data-price="90">Butter Croissant - ₹90</option>
+            <option value="Blueberry Muffin" data-price="120">Blueberry Muffin - ₹120</option>
+            <option value="Chocolate Chip Cookies" data-price="150">Chocolate Chip Cookies - ₹150</option>
+            <option value="Strawberry Cupcake" data-price="100">Strawberry Cupcake - ₹100</option>
+            <option value="Sourdough Bread" data-price="180">Sourdough Bread - ₹180</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" min="1" value="1">
+          <span class="error" id="quantity-error"></span>
+        </div>
+
+        <p class="total">Total: <strong id="total-price">₹450</strong></p>
+
+        <button type="submit">Place Order</button>
+      </form>
+
+      <div id="order-summary" class="summary" hidden>
+        <h3 id="confirm-message"></h3>
+        <ul>
+          <li><span>Customer</span> <strong id="sum-name"></strong></li>
+          <li><span>Product</span> <strong id="sum-product"></strong></li>
+          <li><span>Quantity</span> <strong id="sum-quantity"></strong></li>
+          <li><span>Total</span> <strong id="sum-total"></strong></li>
+        </ul>
+        <p class="note">This is a demo. Your order has not been sent anywhere.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <h3>SweetCrumbs Bakery</h3>
+          <ul>
+            <li><span>Email</span> <a href="mailto:hello@sweetcrumbs.example">hello@sweetcrumbs.example</a></li>
+            <li><span>Phone</span> <a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><span>Address</span> 12, Bakery Street, Chennai, Tamil Nadu</li>
+            <li><span>Opening Hours</span> Monday to Saturday, 9:00 AM to 8:00 PM</li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" placeholder="Your name">
+              <span class="error" id="contact-name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" placeholder="you@example.com">
+              <span class="error" id="contact-email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="5" placeholder="How can we help?"></textarea>
+              <span class="error" id="contact-message-error"></span>
+            </div>
+            <button type="submit">Send Message</button>
+            <p class="note">Demo form: messages are not sent to a real inbox.</p>
+          </form>
+          <div id="contact-confirmation" class="summary" hidden>
+            <h3 id="contact-confirm-message"></h3>
+            <p class="note">This is a demo. Your message has not been sent anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SweetCrumbs Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
